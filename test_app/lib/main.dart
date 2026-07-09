@@ -15,9 +15,11 @@ class MyApp extends StatelessWidget {
       home: Scaffold(
         appBar: AppBar(title: const Text('Scroll Animate List')),
         body: ScrollAnimateList(
+
           itemCount: 30,
           animation: ScrollAnimation.slideDown,
           interval: const Duration(milliseconds: 1),
+          
           // visibilityThreshold: 0.2,
           padding: const EdgeInsets.all(16),
           itemBuilder: (context, index) {
